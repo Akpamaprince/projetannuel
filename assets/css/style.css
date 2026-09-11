@@ -1,0 +1,222 @@
+:root {
+    --vert-fonce: #174a32;
+    --vert: #3f7d4b;
+    --creme: #f8f5ee;
+    --blanc: #ffffff;
+    --orange: #c96b45;
+    --texte: #243129;
+    --bordure: #dce3dc;
+    --ombre: 0 10px 30px rgba(23, 74, 50, 0.1);
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 40px;
+    background: var(--creme);
+    color: var(--texte);
+    font-family: Arial, Helvetica, sans-serif;
+    line-height: 1.6;
+}
+
+h1,
+h2,
+h3 {
+    color: var(--vert-fonce);
+}
+
+h1 {
+    margin-top: 0;
+    font-size: 2.5rem;
+}
+
+a {
+    color: var(--vert-fonce);
+    font-weight: 600;
+    text-decoration: none;
+}
+
+a:hover {
+    color: var(--orange);
+}
+
+/* Menu principal */
+
+nav {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 8px;
+    margin: 25px 0 35px;
+    padding: 20px;
+    border-radius: 12px;
+    background: var(--vert-fonce);
+}
+
+nav a {
+    padding: 12px 14px;
+    border-radius: 7px;
+    color: var(--blanc);
+    white-space: nowrap;
+}
+
+nav a:hover {
+    background: rgba(255, 255, 255, 0.15);
+    color: var(--blanc);
+}
+
+/* Liens sous forme de boutons */
+
+body > p > a,
+article a {
+    display: inline-block;
+    margin-right: 8px;
+    padding: 9px 15px;
+    border: 1px solid var(--vert);
+    border-radius: 8px;
+    background: var(--blanc);
+}
+
+/* Cartes */
+
+article {
+    max-width: 850px;
+    margin: 25px 0;
+    padding: 25px;
+    border: 1px solid var(--bordure);
+    border-radius: 14px;
+    background: var(--blanc);
+    box-shadow: var(--ombre);
+}
+
+article h2 {
+    margin-top: 0;
+    font-size: 1.7rem;
+}
+
+hr {
+    display: none;
+}
+
+/* Formulaires */
+
+form {
+    max-width: 650px;
+    margin: 25px 0;
+    padding: 28px;
+    border: 1px solid var(--bordure);
+    border-radius: 14px;
+    background: var(--blanc);
+    box-shadow: var(--ombre);
+}
+
+label {
+    display: block;
+    margin-bottom: 15px;
+    color: var(--vert-fonce);
+    font-weight: 700;
+}
+
+input,
+textarea,
+select {
+    width: 100%;
+    margin-top: 6px;
+    padding: 12px;
+    border: 1px solid #b9c7bc;
+    border-radius: 8px;
+    background: var(--blanc);
+    font: inherit;
+}
+
+input:focus,
+textarea:focus,
+select:focus {
+    border-color: var(--vert);
+    outline: 3px solid rgba(63, 125, 75, 0.15);
+}
+
+textarea {
+    resize: vertical;
+}
+
+button {
+    padding: 11px 18px;
+    border: 0;
+    border-radius: 8px;
+    background: var(--vert);
+    color: var(--blanc);
+    font-size: 1rem;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+button:hover {
+    background: var(--vert-fonce);
+}
+
+/* Formulaires placés dans une carte */
+
+article form {
+    display: inline-block;
+    width: auto;
+    margin: 5px 0;
+    padding: 0;
+    border: 0;
+    background: transparent;
+    box-shadow: none;
+}
+
+article form button {
+    background: #b5453c;
+}
+
+article form button:hover {
+    background: #8f302a;
+}
+
+/* Affichage sur téléphone */
+
+@media (max-width: 700px) {
+    body {
+        padding: 22px;
+    }
+
+    h1 {
+        font-size: 2rem;
+    }
+
+    article,
+    form {
+        width: 100%;
+    }
+
+    nav {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    nav a {
+        text-align: center;
+    }
+}
+
+nav {
+    width: 100%;
+    gap: 5px;
+}
+
+nav a {
+    padding: 10px 11px;
+    font-size: 0.95rem;
+}
+
+@media (max-width: 1100px) {
+    nav a {
+        padding: 9px;
+        font-size: 0.9rem;
+    }
+}

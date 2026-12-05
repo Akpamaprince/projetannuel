@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>UpcycleConnect - Base</title>
+    <style>
+        body { font-family: Arial, sans-serif; max-width: 800px; margin: 40px auto; padding: 20px; }
+        .box { border: 1px solid #ddd; padding: 20px; margin: 20px 0; border-radius: 8px; }
+        input, button { padding: 8px; margin: 5px 0; width: 100%; box-sizing: border-box; }
+        button { background: #2ecc71; color: white; border: none; cursor: pointer; }
+        button:hover { background: #27ae60; }
+        pre { background: #f4f4f4; padding: 10px; overflow-x: auto; }
+    </style>
+</head>
+<body>
+    <h1>UpcycleConnect - Base Mission 1</h1>
+    <p>Interface de test simple pour l'API Go.</p>
+
+    <div class="box">
+        <h2>Inscription</h2>
+        <input type="email" id="regEmail" placeholder="Email">
+        <input type="password" id="regPassword" placeholder="Mot de passe">
+        <input type="text" id="regFirst" placeholder="Prénom">
+        <input type="text" id="regLast" placeholder="Nom">
+        <select id="regRole">
+            <option value="particulier">Particulier</option>
+            <option value="professionnel">Professionnel</option>
+            <option value="salarie">Salarié</option>
+        </select>
+        <button onclick="register()">S'inscrire</button>
+    </div>
+
+    <div class="box">
+        <h2>Connexion</h2>
+        <input type="email" id="loginEmail" placeholder="Email">
+        <input type="password" id="loginPassword" placeholder="Mot de passe">
+        <button onclick="login()">Se connecter</button>
+    </div>
+
+    <div class="box">
+        <h2>Résultat</h2>
+        <pre id="result">Aucun appel pour le moment</pre>
+    </div>
+
+    <script>
+        const API = "http://localhost:8080";
+
+        async function register() {
+            const data = {
+                email: document.getElementById('regEmail').value,
+                password: document.getElementById('regPassword').value,
+                first_name: document.getElementById('regFirst').value,
+                last_name: document.getElementById('regLast').value,
+                role: document.getElementById('regRole').value
+            };
+            const res = await fetch(API + "/api/auth/register", {
+                method: "POST",
+                headers: { "Content-Type": "application/json" },
+                body: JSON.stringify(data)
+            });
+            const json = await res.json();
+            document.getElementById('result').textContent = JSON.stringify(json, null, 2);
+        }
+
+        async function login() {
+            const data = {
+                email: document.getElementById('loginEmail').value,
+                password: document.getElementById('loginPassword').value
+            };
+            const res = await fetch(API + "/api/auth/login", {
+                method: "POST",
+                headers: { "Content-Type": "application/json" },
+                body: JSON.stringify(data)
+            });
+            const json = await res.json();
+            document.getElementById('result').textContent = JSON.stringify(json, null, 2);
+            if (json.token) {
+                localStorage.setItem('token', json.token);
+                alert("Connecté ! Token stocké.");
+            }
+        }
+    </script>
+</body>
+</html>

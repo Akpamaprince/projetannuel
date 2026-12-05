@@ -1,0 +1,36 @@
+{
+  "url": "http://127.0.0.1:8080/",
+  "viewports": {
+    "desktop": {
+      "width": 1280,
+      "height": 800,
+      "status": 200,
+      "title": "UpcycleConnect",
+      "hasCanvas": false,
+      "bodyTextLen": 819,
+      "bodyTextHash": "ff235088f7dffdf87640a06b61ebf6eb37c1a9b12cc6c9540c7f773cdf12b574",
+      "bodyTextPrefix": "UpcycleConnect MISSION 1 Ce qui dort encore peut devenir une piè",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-preview.png"
+    },
+    "mobile": {
+      "width": 390,
+      "height": 844,
+      "status": 200,
+      "title": "UpcycleConnect",
+      "hasCanvas": false,
+      "bodyTextLen": 826,
+      "bodyTextHash": "85255af698537941da6c52fd2aa186f9485361f101b0c6f5552f7403c81173b2",
+      "bodyTextPrefix": "UpcycleConnect Entrer MISSION 1 Ce qui dort encore peut devenir ",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-preview-mobile.png"
+    }
+  },
+  "brandWarnings": [],
+  "authWarnings": [],
+  "verdictFile": "/workspace/screenshots/app-builder-preview.json"
+}

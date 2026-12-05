@@ -1,0 +1,36 @@
+@import "tailwindcss";
+
+@theme {
+  --color-bg: #f4f1ea;
+  --color-surface: #fffcf7;
+  --color-ink: #1c2416;
+  --color-muted: #6b7264;
+  --color-primary: #2f6b3a;
+  --color-primary-ink: #f7f3ea;
+  --color-clay: #c46b2a;
+  --color-border: #e3dccf;
+  --font-sans: "Outfit", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Fraunces", Georgia, serif;
+  --radius-card: 1.25rem;
+}
+
+@layer base {
+  html,
+  body {
+    background: var(--color-bg);
+    color: var(--color-ink);
+    font-family: var(--font-sans);
+  }
+
+  button:not(:disabled),
+  [role="button"]:not(:disabled) {
+    cursor: pointer;
+  }
+
+  h1,
+  h2,
+  .display {
+    font-family: var(--font-display);
+    letter-spacing: -0.03em;
+  }
+}

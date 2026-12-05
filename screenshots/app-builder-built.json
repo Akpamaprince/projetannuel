@@ -1,0 +1,40 @@
+{
+  "url": "http://127.0.0.1:8081/",
+  "viewports": {
+    "desktop": {
+      "width": 1280,
+      "height": 800,
+      "status": 200,
+      "title": "UpcycleConnect",
+      "hasCanvas": false,
+      "bodyTextLen": 826,
+      "bodyTextHash": "85255af698537941da6c52fd2aa186f9485361f101b0c6f5552f7403c81173b2",
+      "bodyTextPrefix": "UpcycleConnect Entrer MISSION 1 Ce qui dort encore peut devenir ",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-built.png"
+    },
+    "mobile": {
+      "width": 390,
+      "height": 844,
+      "status": 200,
+      "title": "UpcycleConnect",
+      "hasCanvas": false,
+      "bodyTextLen": 826,
+      "bodyTextHash": "85255af698537941da6c52fd2aa186f9485361f101b0c6f5552f7403c81173b2",
+      "bodyTextPrefix": "UpcycleConnect Entrer MISSION 1 Ce qui dort encore peut devenir ",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-built-mobile.png"
+    }
+  },
+  "brandWarnings": [],
+  "authWarnings": [],
+  "verdictFile": "/workspace/screenshots/app-builder-built.json",
+  "divergesFromBaseline": true,
+  "baselineReasons": [
+    "desktop: body text replaced (similar length, page start changed)"
+  ]
+}
